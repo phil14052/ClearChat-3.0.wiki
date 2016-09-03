@@ -39,4 +39,60 @@ We need to start by importing ClearChat 3.0 into your plugin.
 	}	
  ```
 
+##Full code:
+
+```
+package me.Phil14052.Codetest;
+
+import me.phil14052.ClearChat3_0.ClearChat;
+import me.phil14052.ClearChat3_0.API.CCAPI;
+
+import org.bukkit.Bukkit;
+import org.bukkit.event.EventHandler;
+import org.bukkit.event.Listener;
+import org.bukkit.event.player.AsyncPlayerChatEvent;
+import org.bukkit.plugin.java.JavaPlugin;
+
+public class Codetest extends JavaPlugin implements Listener{
+	//The plugin instance
+	private static Codetest plugin;
+	//The api instance:
+        private CCAPI api = null;
+	
+	@Override
+	public void onEnable(){
+		plugin = this;
+		Bukkit.getPluginManager().registerEvents(this, this);
+		//Check if the "ClearChat" plugin is enabled:
+                if(Bukkit.getPluginManager().getPlugin("ClearChat").isEnabled()){
+			api = ClearChat.getApi(plugin);
+		}else{
+			Bukkit.getPluginManager().disablePlugin(plugin);
+		}
+	}
+
+	@Override
+	public void onDisable(){
+		plugin = null;
+	}
+	
+	@EventHandler
+	public void onChat(AsyncPlayerChatEvent e){
+		// This is just a example. If you are making a swear plugin it's better just to cancel the event.
+		if(e.getMessage().contains("BAD WORD")) {
+		    //Clear the global chat with 100 lines where the message is: "A Player said a bad word!"	
+                    api.clearChatGlobal(100, "A Player said a bad word!");
+		}
+	}
+	
+        //Get the instance
+	public static Codetest getInstance(){
+		return plugin;
+	}
+	
+	
+	
+}
+```
+
 #More infomation coming soon!
