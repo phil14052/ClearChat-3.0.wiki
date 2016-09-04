@@ -9,6 +9,7 @@ It is very easy to download ClearChat 3.0. There are two ways. One of them is fo
 3. Now put the `ClearChat.jar` file in your plugin folder. (The plugin folder is in your server folder).
 4. Start the server.
 5. You have now downloaded clearchat 3.0.
+
 ###OPTIONAL:
 6. I would recommend to edit the `config.yml` and `lang.yml` files.
 7. Use `/clearchat reload` to update the your edits.
@@ -22,6 +23,7 @@ It is very easy to download ClearChat 3.0. There are two ways. One of them is fo
 4. Now put the `ClearChat.jar` file in your plugin folder. (The plugin folder is in your server folder).
 5. Start the server.
 6. You have now downloaded clearchat 3.0.
+
 ###OPTIONAL:
 7. I would recommend to edit the `config.yml` and `lang.yml` files.
 8. Use `/clearchat reload` to update the your edits.
