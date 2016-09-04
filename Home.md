@@ -2,7 +2,7 @@
 ***
 
 #User guides
- - [Install]()
+ - [Install](https://github.com/phil14052/ClearChat-3.0/wiki/Installation)
  - [Commands & Permissions](https://github.com/phil14052/ClearChat-3.0/wiki/Commands-&-Permissions)
 
 #Quick links:
