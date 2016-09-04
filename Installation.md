@@ -1,6 +1,6 @@
 #Installation:
 
-It is very easy to download ClearChat 3.0. There are two ways. One of them is for people [upgrading](https://github.com/phil14052/ClearChat-3.0/wiki/_new#i-am-updgrading) and the other is for people downloading it for the [first time](https://github.com/phil14052/ClearChat-3.0/wiki/Installation#im-new) on the server.
+It is very easy to download ClearChat 3.0. There are two ways. One of them is for people [upgrading](https://github.com/phil14052/ClearChat-3.0/wiki/#i-am-updgrading) and the other is for people downloading it for the [first time](https://github.com/phil14052/ClearChat-3.0/wiki/Installation#im-new) on the server.
 
 #I'm new:
 
