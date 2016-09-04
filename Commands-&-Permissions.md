@@ -9,10 +9,11 @@ Commands | Permissions
 `/clearchat global [-s/-a]` | `None yet`
 `/clearchat personal [-s]` | `None yet`
 
-* () - Required arguments
-* [] - Optional arguments
-* -s - Silent (No message)
-* -a - Anonymous (Will not display the name)
+---
+>* __()__ - _Required arguments_
+* __[]__ - _Optional arguments_
+* __-s__ - _Silent (No message)_
+* __-a__ - _Anonymous (Will not display the name)_
 
 ---
 
