@@ -1,1 +1,1 @@
-Copyright © 2016-2016 Philip Flyvholm
+Copyright © 2016-2017 Philip Flyvholm
