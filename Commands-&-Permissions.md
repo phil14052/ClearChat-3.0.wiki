@@ -6,8 +6,10 @@ Commands | Permissions
 `/clearchat reload` | `clearchat.reload`
 `/clearchat mutechat (global)` | `None yet`
 `/clearchat mutechat (personal) [player]` | `None yet`
-`/clearchat global [-s/-a]` | `None yet`
-`/clearchat personal [-s]` | `None yet`
+`/clearchat global` | `clearchat.commands.global`
+`/clearchat global -s` | `clearchat.commands.global.silent` 
+`/clearChat global -a` | `clearchat.commands.global.anonymous`
+`/clearchat personal [-m]` | `clearchat.commands.personal`
 
 ---
 >* __()__ - _Required arguments_
