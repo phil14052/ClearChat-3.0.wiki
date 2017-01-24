@@ -4,8 +4,9 @@ Commands | Permissions
 --- | --- 
 `/clearchat` | `None`
 `/clearchat reload` | `clearchat.reload`
-`/clearchat mutechat (global)` | `None yet`
-`/clearchat mutechat (personal) [player]` | `None yet`
+`/clearchat mutechat` | `clearchat.commands.mutechat`
+`/clearchat mutechat (global)` | `clearchat.commands.mutechat.global`
+`/clearchat mutechat (personal) [player]` | `clearchat.commands.mutechat.personal`
 `/clearchat global` | `clearchat.commands.global`
 `/clearchat global -s` | `clearchat.commands.global.silent` 
 `/clearChat global -a` | `clearchat.commands.global.anonymous`
@@ -16,6 +17,7 @@ Commands | Permissions
 * __[]__ - _Optional arguments_
 * __-s__ - _Silent (No message)_
 * __-a__ - _Anonymous (Will not display the name)_
+* __-m__ - _No message_
 
 ---
 
