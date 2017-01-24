@@ -5,7 +5,6 @@ To see how to install the api please go to: https://github.com/phil14052/ClearCh
 
 ##API methods:
 
-```
 Method| Description
 --- | ---
 `clearChatGlobal()` | Clears the global chat.
@@ -20,6 +19,5 @@ Method| Description
 `clearChatPersonal(Player p, String message)` | Clears the personal chat of p
 `clearChatPersonal(Player p, int Lines)` | Clears the personal chat of p
 `clearChatPersonal(Player p, int Lines, String message)` | Clears the personal chat of p
-```
 
 ##Custom events:
