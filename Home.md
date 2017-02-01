@@ -9,4 +9,4 @@
 
 API Usage:
  - [Basic](https://github.com/phil14052/ClearChat-3.0/wiki/ClearChat-API---Basics)
- - [Advanced]()
+ - [Advanced](https://github.com/phil14052/ClearChat-3.0/wiki/ClearChat-API-Advanced)
