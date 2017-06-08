@@ -27,4 +27,5 @@ Permission | Description
 --- | ---
 `clearchat.mutechat.bypass` | If a player has muted their or the global chat the players with this permission can still chat.
 `clearchat.custom` | In the config you can add some of your own permissions nodes
+`clearchat.global.bypass` | If you have this permission. Then your chat will not be cleared on global clear.
 
