@@ -11,6 +11,7 @@ Commands | Permissions
 `/clearchat global -s` | `clearchat.commands.global.silent` 
 `/clearChat global -a` | `clearchat.commands.global.anonymous`
 `/clearchat personal [-m]` | `clearchat.commands.personal`
+`/clearchat gui` | `none`
 
 ---
 >* __()__ - _Required arguments_
